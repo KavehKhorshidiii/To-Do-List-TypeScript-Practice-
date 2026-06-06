@@ -2,7 +2,7 @@
 
 
 
-<h1 align="center">✅ To-Do List (TypeScript Practice)</h1>
+<h1 align="center">To-Do List (TypeScript Practice)</h1>
 
 
 <br/>
@@ -10,7 +10,7 @@
 <br/>
 
 
-## 🌐 Live Demo  
+## Live Demo  
 
 [Open the Live Website](https://to-do-list-type-script-practice.vercel.app/)
 
@@ -19,7 +19,7 @@
 <br/>
 
 
-## 📄 Description
+## Description
 
 This project is a simple ToDo List created only for practicing TypeScript.
 I built this list using TypeScript to get familiar with types, interfaces, and DOM manipulation in TypeScript.
@@ -30,7 +30,7 @@ This is my first experience with TypeScript, and the goal was just learning and 
 <br/>
 
 
-## 🖱️ Usage
+## Usage
 
 1. Type your task inside the input field.
 2. To add the task: You can either click the ➕ button Or simply press the Enter key on your keyboard.
@@ -42,7 +42,7 @@ This is my first experience with TypeScript, and the goal was just learning and 
 <br/>
 
 
-## ✨ Features
+## Features
 
 - Add new tasks (using the + button or Enter key)
 - Delete individual tasks (trash bin button appears on hover)
@@ -57,7 +57,7 @@ This is my first experience with TypeScript, and the goal was just learning and 
 <br/>
 
 
-## 📦 Installation & Usage
+## Installation & Usage
 
 ###### Requirements 
 - Node.js 
@@ -92,7 +92,7 @@ npx tsc --watch
 <br/>
 
 
-## ⚙️ Tech Stack
+## Tech Stack
 
 - TypeScript
 
@@ -101,7 +101,7 @@ npx tsc --watch
 <br/>
 
 
-## 🎯 Project Goals
+## Project Goals
 
 - Learn the basics of TypeScript through a simple real-world project
 - Practice using type annotations, interfaces, and DOM typing
@@ -114,22 +114,14 @@ npx tsc --watch
 <br/>
 
 
-## 📌 TODO (Next Steps)
+## TODO (Next Steps)
 ...
 
 <br/>
 <br/>
 
 
-## ⚖️ License
-...
-
-
-<br/>
-<br/>
-
-
-## 🧪 Testing
+## License
 ...
 
 
@@ -137,7 +129,15 @@ npx tsc --watch
 <br/>
 
 
-## 🌌 ScreenShot
+## Testing
+...
+
+
+<br/>
+<br/>
+
+
+## ScreenShot
 
 ###### Desktop
 
